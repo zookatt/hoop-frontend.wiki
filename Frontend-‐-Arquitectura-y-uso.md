@@ -82,3 +82,13 @@ src/
 │   ├── constants/
 │   └── utils/
 └── views/
+
+Separé la lógica de negocio y comunicación con API de los componentes visuales. Las vistas solo coordinan componentes, los servicios llaman al backend y los composables gestionan estado.
+
+views/              -> pantallas y composición
+components/         -> UI reutilizable
+core/api/           -> llamadas HTTP
+core/auth/          -> token, usuario, rutas por rol
+composables/        -> lógica de estado: loading, errores, filtros
+shared/utils/       -> formatters, labels, reglas visuales
+
